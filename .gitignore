@@ -1,0 +1,18 @@
+node_modules/
+.env
+.DS_Store
+*.log
+
+# Backend
+backend/public/pdfs/*.pdf
+
+# Frontend
+frontend/build/
+frontend/node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db

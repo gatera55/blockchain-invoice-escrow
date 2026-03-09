@@ -1,0 +1,13 @@
+{
+  "compiler": {
+    "name": "solc",
+    "version": "0.8.19"
+  },
+  "language": "Solidity",
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    }
+  }
+}

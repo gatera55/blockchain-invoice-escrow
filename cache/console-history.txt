@@ -1,0 +1,2 @@
+.exit
+taskkill /F /IM node.exe
